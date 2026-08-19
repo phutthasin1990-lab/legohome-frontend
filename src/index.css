@@ -1,0 +1,61 @@
+/* รีเซ็ตค่าเริ่มต้นของเบราว์เซอร์ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+/* คอนเทนเนอร์หลัก ครอบทั้งแอป */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* บังคับให้ความสูงเต็มหน้าจอพอดี */
+  background-color: #f4f4f9; /* สีพื้นหลัง */
+}
+
+/* แถบนำทางด้านบน */
+.top-nav {
+  display: flex;
+  justify-content: space-between; /* ดันเมนูซ้ายและปุ่มขวาให้ห่างกันไปคนละฝั่ง */
+  align-items: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+  background-color: #ffffff;
+  padding: 15px 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* ใส่เงาบางๆ ด้านล่าง */
+}
+
+/* ลิงก์ในแถบด้านบน */
+.nav-items a {
+  margin-right: 15px;
+  text-decoration: none; /* เอาเส้นใต้ลิงก์ออก */
+  color: #333;
+  font-weight: bold;
+}
+
+/* ปุ่มเข้าสู่ระบบด้านบนขวา */
+.login-btn {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* พื้นที่เนื้อหาตรงกลาง */
+.content-area {
+  flex: 1; /* ขยายให้เต็มพื้นที่ที่เหลือตรงกลาง */
+  overflow-y: auto; /* ถ้าเนื้อหายาวเกินจอ ให้ไถขึ้นลงได้ */
+  padding: 20px;
+  text-align: center;
+}
+
+/* ------------------------------------- */
+/* โหมดสำหรับหน้าจอมือถือ (Responsive)   */
+/* ------------------------------------- */
+@media (max-width: 600px) {
+  .nav-items {
+    display: none; /* ซ่อนเมนู 3 อันด้านบนในมือถือ เพื่อประหยัดพื้นที่ */
+  }
+}

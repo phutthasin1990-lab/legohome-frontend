@@ -1,0 +1,133 @@
+/* รีเซ็ตค่าเริ่มต้นของเบราว์เซอร์ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+/* คอนเทนเนอร์หลัก ครอบทั้งแอป */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f4f4f9;
+}
+
+/* ------------------------------------- */
+/* แถบนำทางด้านบน (Navbar)              */
+/* ------------------------------------- */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 15px 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-items a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.login-btn {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* พื้นที่เนื้อหาตรงกลาง */
+.content-area {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.home-content {
+  margin-top: 20px;
+}
+
+/* ------------------------------------- */
+/* ตกแต่งกล่องฟอร์ม Login / Register     */
+/* ------------------------------------- */
+.form-container {
+  max-width: 400px;
+  margin: 40px auto 0;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* จัดเรียงช่องกรอกข้อมูลให้อยู่คนละบรรทัด */
+.form-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+}
+
+/* เปลี่ยนสีขอบเวลากดพิมพ์ข้อความ */
+.form-container input:focus {
+  border-color: #646cff;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.toggle-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.toggle-text span {
+  color: #646cff;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* ------------------------------------- */
+/* โหมดสำหรับหน้าจอมือถือ (Responsive)   */
+/* ------------------------------------- */
+@media (max-width: 600px) {
+  .nav-items {
+    display: none;
+  }
+  .form-container {
+    padding: 20px;
+    margin-top: 20px;
+  }
+}
